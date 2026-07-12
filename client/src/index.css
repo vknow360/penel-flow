@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  /* Background layers (darkest to lightest) */
+  --color-bg-primary: #0a0a0f;
+  --color-bg-secondary: #12121a;
+  --color-bg-tertiary: #1a1a2e;
+  --color-bg-elevated: #22223a;
+
+  /* Accent — vibrant purple */
+  --color-accent: #6c5ce7;
+  --color-accent-hover: #7c6ef7;
+  --color-accent-glow: rgba(108, 92, 231, 0.3);
+
+  /* Status */
+  --color-success: #00d48a;
+  --color-warning: #ffc107;
+  --color-danger: #ff4757;
+
+  /* Borders */
+  --color-border-default: #2a2a3e;
+  --color-border-hover: #3a3a52;
+
+  /* Typography */
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", "Fira Code", ui-monospace, monospace;
+}
