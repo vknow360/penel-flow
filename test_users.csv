@@ -1,0 +1,9 @@
+name,email,role
+Alice Interviewer,alice@convgo.com,INTERVIEWER
+Bob Interviewer,bob@convgo.com,INTERVIEWER
+Carol Interviewer,carol@convgo.com,INTERVIEWER
+David Candidate,david@convgo.com,CANDIDATE
+Eve Candidate,eve@convgo.com,CANDIDATE
+Frank Candidate,frank@convgo.com,CANDIDATE
+Grace Candidate,grace@convgo.com,CANDIDATE
+Heidi Candidate,heidi@convgo.com,CANDIDATE

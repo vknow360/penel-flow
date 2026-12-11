@@ -1,7 +1,7 @@
-const ROLES = {
-    ADMIN: "admin",
-    INTERVIEWER: "interviewer",
-    CANDIDATE: "candidate",
+export const ROLES = {
+  ADMIN: 'ADMIN',
+  INTERVIEWER: 'INTERVIEWER',
+  CANDIDATE: 'CANDIDATE',
 };
 
-export default { ROLES };
+export default ROLES;

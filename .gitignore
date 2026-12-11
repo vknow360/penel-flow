@@ -1,30 +1,23 @@
-# Dependencies
-node_modules/
+node_modules
 
-# Environment files
-.env
-.env.local
-.env.*.local
+# Output
+.output
+.vercel
+.netlify
+.wrangler
+/.svelte-kit
+/build
 
-# Logs
-logs/
-*.log
-
-# OS files
+# OS
 .DS_Store
 Thumbs.db
 
-# IDE
-.vscode/
-.idea/
+# Env
+.env
+.env.*
+!.env.example
+!.env.test
 
-# Build output
-dist/
-build/
-
-# Prisma
-server/src/generated/
-
-# Phase docs
-implementation_plan.md
-phase*.md
+# Vite
+vite.config.js.timestamp-*
+vite.config.ts.timestamp-*

@@ -1,14 +1,47 @@
 {
-  "name": "panelflow",
-  "version": "1.0.0",
-  "private": true,
-  "description": "",
-  "scripts": {
-    "dev:server": "pnpm --filter server dev",
-    "dev:client": "pnpm --filter client dev"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "packageManager": "pnpm@10.26.1"
+	"name": "meet",
+	"private": true,
+	"version": "0.0.1",
+	"type": "module",
+	"scripts": {
+		"dev": "vite dev --host",
+		"build": "vite build",
+		"preview": "vite preview",
+		"prepare": "svelte-kit sync || echo ''",
+		"check": "svelte-kit sync && svelte-check --tsconfig ./jsconfig.json",
+		"check:watch": "svelte-kit sync && svelte-check --tsconfig ./jsconfig.json --watch"
+	},
+	"devDependencies": {
+		"@sveltejs/adapter-auto": "^7.0.1",
+		"@sveltejs/kit": "^2.63.0",
+		"@sveltejs/vite-plugin-svelte": "^7.1.2",
+		"@tailwindcss/vite": "^4.3.0",
+		"@vitejs/plugin-basic-ssl": "^2.3.0",
+		"svelte": "^5.56.1",
+		"svelte-check": "^4.6.0",
+		"tailwindcss": "^4.3.0",
+		"typescript": "^6.0.3",
+		"vite": "^8.0.16"
+	},
+	"dependencies": {
+		"@prisma/adapter-pg": "^7.9.1",
+		"@prisma/client": "^7.9.1",
+		"@sveltejs/adapter-node": "^5.5.7",
+		"bcryptjs": "^3.0.3",
+		"ioredis": "^6.0.0",
+		"jsonwebtoken": "^9.0.3",
+		"mediasoup": "^3.23.2",
+		"mediasoup-client": "^3.21.0",
+		"pg": "^8.22.0",
+		"prisma": "^7.9.1",
+		"socket.io": "^4.8.3",
+		"socket.io-client": "^4.8.3",
+		"zod": "^4.4.3"
+	},
+	"pnpm": {
+		"onlyBuiltDependencies": [
+			"mediasoup",
+			"bcryptjs"
+		]
+	}
 }
